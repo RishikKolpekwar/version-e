@@ -1,0 +1,500 @@
+   54  bin/ci -i testcases/week3/hello_world.s
+   55  make all
+   56  bin/ci -i testcases/week3/hello_world.s
+   57  make test_week3
+   58  make all
+   59  make test_week3
+   60  make all
+   61  make all
+   62  make all
+   63  make test_week3
+   64  make all
+   65  make all
+   66  make all
+   67  make all
+   68  make all
+   69  make all
+   70  make test_week3
+   71  make make all
+   72  make all
+   73  bin/ci -i testcases/week3/memory_store.s
+   74  clear
+   75  bin/ci -i testcases/week3/memory_store.s
+   76  clear
+   77  make all
+   78  bin/ci -i testcases/week3/memory_store.s
+   79  make all
+   80  make all
+   81  make all
+   82  make test_week3
+   83  bin/ci -i testcases/week3/memory_store.s
+   84  make all
+   85  bin/ci -i testcases/week3/memory_store.s
+   86  ci_reference -i testcases/week3/memory_store.s
+   87  make all
+   88  ci_reference -i testcases/week3/memory_store.s
+   89  bin/ci -i testcases/week3/memory_store.s
+   90  make all
+   91  bin/ci -i testcases/week3/memory_store.s
+   92  make test_week3
+   93  make all
+   94  make test_week3
+   95  git add .
+   96  git commit -m "week 3"
+   97  git push
+   98  git remote -v
+   99  git add .
+  100  git commit -m "week 3"
+  101  git push
+  102  git pull --rebase
+  103  git push
+  104  git config --global credential.helper cache
+  105  git credential-cache exit
+  106  git push
+  107  git credential-cache exit
+  108  git remote -v
+  109  git push origin main
+  110  git push
+  111  git push
+  112  git remote -v
+  113  git config --global user.email
+  114  git config --global user.email
+  115  git login
+  116  git remote set-url origin git@github.com:cs429-sp2026/ci-lab-RishikKolpekwar.git
+  117  git push
+  118  ls ~/.ssh
+  119  git push
+  120  git push
+  121  ssh -T git@github.com
+  122  git push
+  123  git push
+  124  ssh-keygen -t ed25519 -C "your_github_email@example.com"
+  125  ssh-keygen -t ed25519 -C "rishikkolpekwar@gmail.com"
+  126  eval "$(ssh-agent -s)"
+  127  ssh-add ~/.ssh/id_ed25519
+  128  cat ~/.ssh/id_ed25519.pub
+  129  cat ~/.ssh/id_ed25519.pub
+  130  ssh -T git@github.com
+  131  git push
+  132  make test_week3
+  133  make al
+  134  make all
+  135  make all
+  136  make all
+  137  make all
+  138  make all
+  139  make all
+  140  make test_hashtable
+  141  make all
+  142  make test_hashtable
+  143  make all
+  144  make test_hashtable
+  145  make all
+  146  make test_hashtable
+  147  make all
+  148  make all
+  149  make all
+  150  make test_hashtable
+  151  make
+  152  gdb ./bin/ht_test
+  153  make clean && make
+  154  gdb ./bin/ht_test
+  155  make all
+  156  make test_hashtable
+  157  make clean && make
+  158  make all
+  159  make clean && make
+  160  make test_hashtable
+  161  make all
+  162  make test_week2
+  163  make all
+  164  make test_week2
+  165  make test_week4
+  166  ci_reference -i testcases/b.cond/s
+  167  ci_reference -i testcases/b.cond.s
+  168  ci_reference -i testcases/week4/b.cond.s
+  169  bin/ci -i testcases/week4/b.cond.s
+  170  make all
+  171  bin/ci -i testcases/week4/b.cond.s
+  172  bin/ci -i testcases/week4/b.cond.s
+  173  ci_reference -i testcases/week4/b.cond.s
+  174  bin/ci -i testcases/week4/b.cond.s
+  175  make all
+  176  make all
+  177  bin/ci -i testcases/week4/b.cond.s
+  178  gdb --args bin/ci -i testcases/week4/b.cond.s
+  179  gdb --args bin/ci -i testcases/week4/b.cond.s
+  180  make clean && make
+  181  gdb --args bin/ci -i testcases/week4/b.cond.s
+  182  make all
+  183  bin/ci -i testcases/week4/b.cond.s
+  184  make test_week4
+  185  bin/ci -i testcases/week4/b.eq_err.s
+  186  ci_reference -i testcases/week4/b.eq_err.s
+  187  make all
+  188  ci_reference -i testcases/week4/b.eq_err.s
+  189  bin/ci -i testcases/week4/b.eq_err.s
+  190  ci_reference -i testcases/week4/b_err.s
+  191  bin/ci -i testcases/week4/b_err.s
+  192  make all
+  193  bin/ci -i testcases/week4/b_err.s
+  194  ci_reference -i testcases/week4/b_err.s
+  195  ci_reference -i testcases/week4/b.gt_err.s
+  196  bin/ci -i testcases/week4/b.gt_err.s
+  197  bin/ci -i testcases/week4/b.gt_err.s
+  198  make all
+  199  bin/ci -i testcases/week4/b.gt_err.s
+  200  ci_reference -i testcases/week4/b.gt_err.s
+  201  ci_reference -i testcases/week4/b.lt_err.s
+  202  bin/ci -i testcases/week4/b.lt_err.s
+  203  bin/ci -i testcases/week4/call_err2.s
+  204  ci_reference -i testcases/week4/call_err2.s
+  205  make all
+  206  ci_reference -i testcases/week4/call_err2.s
+  207  bin/ci -i testcases/week4/call_err2.s
+  208  bin/ci -i testcases/week4/call_err4.s
+  209  ci_reference -i testcases/week4/call_err4.s
+  210  make all
+  211  make test_week4
+  212  ci_reference -i testcases/week4/sqrt.s
+  213  bin/ci -i testcases/week4/sqrt.s
+  214  make all
+  215  bin/ci -i testcases/week4/sqrt.s
+  216  ci_reference -i testcases/week4/sqrt.s
+  217  make all
+  218  make test_week4
+  219  make all
+  220  make all
+  221  make test_week4
+  222  make all
+  223  make test_week4
+  224  git add .
+  225  git commit -m "week 4"
+  226  git push
+  227  bin/ci -i testcases/week4/fib_recursive.s
+  228  ci_reference -i testcases/week4/fib_recursive.s
+  229  make clean && make && make test_week4
+  230  make test_week4
+  231  make clean
+  232  make
+  233  make test_week4
+  234  git add .
+  235  git commit -m "week 4 fixed"
+  236  git push
+  237  make clean && make
+  238  make all
+  239  make clean && make
+  240  make all
+  241  make all
+  242  make all
+  243  make all
+  244  make all
+  245  make clean && make
+  246  make all
+  247  make all
+  248  make all
+  249  make all
+  250  make clean && all
+  251  make clean && make
+  252  make test_week4
+  253  git clone https://github.com/cs429-sp2026/mm-lab-RishikKolpekwar
+  254  make heap_runner
+  255  ./heap_runner 
+  256  make heap_runner
+  257  ./heap_runner 
+  258  make heap_runner
+  259  ./heap_runner 
+  260  make heap_runner
+  261  ./heap_runner 
+  262  make heap_runner
+  263  make heap_runner
+  264  ./heap_runner 
+  265  make && ./runner traces/week1/short1.rep
+  266  make all
+  267  make && ./runner traces/week1/short1.rep
+  268  ./runner -r traces/week1/short2.rep
+  269  ./runner -r traces/week1/short1-bal.rep
+  270  ./runner -r traces/week1/short2-bal.rep
+  271  ./runner -r traces/week1/oom_easy.rep
+  272  python3 driver.py -w1
+  273  python3 driver.py -w1
+  274  make
+  275  python3 driver.py -w1
+  276  python3 driver.py -w1
+  277  git add .
+  278  git commit -m "week1"
+  279  git push
+  280  git push
+  281  clae
+  282  clear
+  283  make
+  284  ./runner traces/week1/short1.rep
+  285  ./runner traces/week1/short1.rep
+  286  make && ./runner traces/week1/short1.rep
+  287  make && ./runner traces/week1/short1.rep
+  288  make && ./runner traces/week1/short1.rep
+  289  make && ./runner traces/week1/short1.rep
+  290  make && ./runner traces/week1/short1.rep
+  291  python3 driver.py -w1
+  292  make && ./runner traces/week1/short1.rep
+  293  python3 driver.py -w1
+  294  make heap_runner && ./heap_runner
+  295  python3 driver.py
+  296  make heap_runner && ./heap_runner
+  297  make heap_runner && ./heap_runner
+  298  make heap_runner && ./heap_runner
+  299  python3 driver.py
+  300  make clean && make all && ./runner -r traces/week2/basic/coalescing-bal.rep
+  301  ./runner -d
+  302  make clean && make all && ./runner -r traces/week2/basic/coalescing-bal.rep
+  303  python3 driver.py
+  304  ./runner -d
+  305  make all
+  306  ./runner -d
+  307  python3 driver.py
+  308  git add .
+  309  git commit -m "week 2"
+  310  git push
+  311  git push
+  312  git push
+  313  git push
+  314  make heap_runner && ./heap_runner
+  315  make && python3 driver.py
+  316  git add .
+  317  git commit -m "week2"
+  318  git push
+  319  python3 driver.py -w1
+  320  make
+  321  python3 driver.py
+  322  make
+  323  python3 driver.py
+  324  make
+  325  python3 driver.py
+  326  git add .
+  327  git commit -m "week 2"
+  328  git push
+  329  python3 driver.py
+  330  make
+  331  python3 driver.py
+  332  clear
+  333  pwd
+  334  ls 
+  335  git clone git@github.com:RishikKolpekwar/mastery-version-f.git
+  336  ls 
+  337  ls
+  338  cd mastery-version-f-master/
+  339  make
+  340  bin/a.out -t short1.rep
+  341  touch ~/.gdbinit
+  342  echo "set history save on" > ~/.gdbinit
+  343  ls -a
+  344  cat ~/.gdbinit
+  345  make
+  346  gdb bin/a.out
+  347  make debug
+  348  make
+  349  make clean
+  350  make debug
+  351  gdb bin/a.out
+  352  make all
+  353  make
+  354  make clean
+  355  make debug
+  356  gdb grind.c
+  357  gdb bin/a.out
+  358  make check
+  359  make comp
+  360  make clean
+  361  makecomp
+  362  make comp
+  363  make all
+  364  make clean
+  365  make debug
+  366  make check
+  367  ref.out -t testcases/short1.rep
+  368  bash 
+  369  chmod +x ref.out
+  370  ref.out -t testcases/short1.rep
+  371  bin/a.out -t testcases/short1.rep
+  372  gdb bin/a.out
+  373  make clean
+  374  make debug
+  375  ref.out -t testcases/short1.rep
+  376  make
+  377  bin/a.out -t testcases/short1.rep
+  378  make clean
+  379  make debug
+  380  gdb bin/a.out
+  381  make clean
+  382  make debug
+  383  gdb bin/a.out
+  384  make clean
+  385  make debug
+  386  gdb bin/a.out
+  387  make clean
+  388  make debug
+  389  gdb bin/a.out
+  390  make clean
+  391  make debug
+  392  gdb bin/a.out
+  393  make clean
+  394  make debug
+  395  gdb bin/a.out
+  396  make all
+  397  make clean
+  398  make debug
+  399  gdb bin/a.out
+  400  make 
+  401  make check
+  402  ref.out -t testcases/short1.rep
+  403  ref.out -t testcases/short2.rep
+  404  make comp
+  405  cd ..
+  406  cd ..
+  407  git clone git@github.com:RishikKolpekwar/mastery-b.git
+  408  make
+  409  mini_ci testcases/basic_add.s
+  410  gdb mini_ci
+  411  make clean
+  412  make all
+  413  make
+  414  make debug
+  415  make debug
+  416  make debug
+  417  gdb mini_ci
+  418  make 
+  419  make debug
+  420  gdb mini_ci
+  421  make clean
+  422  make debug
+  423  gdb mini_ci
+  424  git clone git@github.com:RishikKolpekwar/version-c-mastery.git
+  425  cleae
+  426  git clone git@github.com:RishikKolpekwar/version-e.git
+  427  make
+  428  mini_ci testcases/basic_add.s
+  429  mini_ci_reference testcases/basic_add.s
+  430  chmod +x mini_ci_reference
+  431  mini_ci_reference testcases/basic_add.s
+  432  gdb mini_ci
+  433  make clean
+  434  make debug
+  435  gdb mini_ci
+  436  make clean
+  437  make debug
+  438  mini_ci_reference testcases/basic_add.s
+  439  mini_ci testcases/basic_add.s
+  440  make check
+  441  make debug
+  442  gdb mini_ci
+  443  make debug
+  444  make clean
+  445  make debug
+  446  make check
+  447  mini_ci_reference /testcases/basic_add.s
+  448  chmod +x mini_ci_reference
+  449  mini_ci_reference /testcases/basic_add.s
+  450  mini_ci /testcases/basic_add.s
+  451  make check
+  452  mini_ci /testcases/basic_add.s
+  453  mini_ci_reference /testcases/basic_add.s
+  454  mini_ci_reference /testcases/basic_add.s
+  455  mini_ci /testcases/basic_add.s
+  456  make check
+  457  gdb mini_ci_reference
+  458  mini_ci /testcases/basic_add.s
+  459  gdb mini_ci
+  460  y
+  461  y
+  462  make debug
+  463  make clean
+  464  make debug
+  465  gdb mini_ci
+  466  y
+  467  make clean
+  468  make debug
+  469  gdb mini_ci
+  470  make clean
+  471  make debug
+  472  mini_ci /testcases/basic_add.s
+  473  make
+  474  gdb mini_ci
+  475  mini_ci /testcases/basic_add.s
+  476  mini_ci /testcases/basic_add.s
+  477  make
+  478  make clean
+  479  mini_ci /testcases/basic_add.s
+  480  ./mini_ci /testcases/basic_add.s
+  481  mini_ci /testcases/basic_add.s
+  482  make all
+  483  make
+  484  mini_ci /testcases/basic_add.s
+  485  make check
+  486  mini_ci /testcases/basic_add.s
+  487  make clean
+  488  mini_ci /testcases/basic_add.s
+  489  make all
+  490  make
+  491  gdb mini_ci
+  492  mini_ci /testcases/basic_add.s
+  493  mini_ci testcases/basic_add.s
+  494  gdb mini_ci
+  495  make clean
+  496  make debug
+  497  gdb mini_ci
+  498  make clean
+  499  make debug
+  500  make check
+  501  ls -a
+  502  touch ~/.gdbinit
+  503  ls -a
+  504  cd ..
+  505  ls -a
+  506  cd version-e/
+  507  touch ~/.gdbinit
+  508  ls -a
+  509  make 
+  510  mini_ci basic_add.s
+  511  mini_ci testcases/basic_add.s
+  512  mini_ci_reference testcases/basic_add.s
+  513  chmod x+ mini_ci_reference
+  514  chmod +x mini_ci_reference
+  515  mini_ci_reference testcases/basic_add.s
+  516  make clean
+  517  make debug
+  518  gdb mini_ci
+  519  make clean
+  520  make debug
+  521  mini_ci testcases/basic_add.s
+  522  make check
+  523  gdb mini_ci
+  524  make clean
+  525  make debug
+  526  mini_ci testcases/basic_add.s
+  527  gdb mini_ci
+  528  y
+  529  make clean
+  530  make debug
+  531  mini_ci testcases/basic_a
+  532  mini_ci testcases/basic_add.s
+  533  gdb mini_ci
+  534  make clean
+  535  make debug
+  536  mini_ci testcases/basic_add.s
+  537  make check
+  538  mini_ci testcases/multi_op.s
+  539  mini_ci_reference testcases/multi_op.s
+  540  mini_ci testcases/multi_op.s
+  541  gdb mini_ci
+  542  make clean
+  543  make debug
+  544  gdb mini_ci
+  545  make clean
+  546  make debug
+  547  mini_ci testcases/multi_op.s
+  548  make clean
+  549  make debug
+  550  mini_ci testcases/multi_op.s
+  551  make check
+  552  history
+  553  history > shell_logs.txt

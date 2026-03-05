@@ -1,0 +1,8 @@
+ 149  c
+  150  c
+  151  print *val_b
+  152  c
+  153  c
+  154  print *val_b
+  155  print *val_a
+  156  print head->next->next

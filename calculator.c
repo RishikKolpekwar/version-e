@@ -52,15 +52,21 @@ int calculate_result(struct Reader *reader) {
             free(val_a);
             free(val_b);
             free(op);
-            free(head);
+            
             head = new_token;
+            //explain how when i have head values its working below when i free them.
+            //head->next = NULL;
+            //free(head);
         }
         advance(reader);
     }
-    if (head != NULL && !head->next) {
-        return head->val;
+    if ((head != NULL) && (head->next == NULL)) {
+        int value = head->val;
+        free(head);
+        return value;
     } else {
         reader->had_error = true;
         return -1;
     }
+    //how do i find where its aborting
 }
